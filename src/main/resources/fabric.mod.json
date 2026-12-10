@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chadfastgap",
+  "version": "${version}",
+  "name": "ChadFastGap Standalone",
+  "description": "Standalone port of the ChadFastGap golden-apple use controller.",
+  "authors": ["The guy"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.theguy.chadfastgap.ChadFastGapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "key.category.chadfastgap.main": "ChadFastGap",
+  "key.chadfastgap.toggle": "Toggle ChadFastGap",
+  "key.chadfastgap.delay_down": "Decrease Delay",
+  "key.chadfastgap.delay_up": "Increase Delay",
+  "key.chadfastgap.hold_gap": "Toggle Hold Gap",
+  "key.chadfastgap.safe_gap": "Toggle Safe Gap"
+}
